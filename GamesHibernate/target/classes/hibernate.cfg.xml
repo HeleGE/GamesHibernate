@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+        <property name="connection.driver_class">org.sqlite.JDBC</property>
+        <property name="connection.url">jdbc:sqlite:rawg_sqlite.db?date_string_format=yyyy-MM-dd</property>
+        <property name="dialect">org.hibernate.community.dialect.SQLiteDialect</property>
+        <property name="hibernate.hbm2ddl.auto">update</property>
+        <property name="hibernate.show_sql">false</property>
+
+        <mapping class="model.Game"/>
+        <mapping class="model.Platform"/>
+        <mapping class="model.GamePlatform"/>
+        <mapping class="model.Genre"/>
+        <mapping class="model.Achievement"/>
+
+    </session-factory>
+</hibernate-configuration>
